@@ -1,0 +1,162 @@
+/* Reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	background-color: white;
+}
+
+/* Header */
+header {
+	background-color: #000;
+	color: #fff;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px 40px;
+	position: relative;
+}
+
+header .logo {
+	font-size: 1.2em;
+	font-weight: bold;
+}
+
+header nav ul {
+	list-style: none;
+	display: flex;
+	gap: 20px;
+}
+
+header nav ul li a {
+	color: white;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+header nav ul li a:hover {
+	text-decoration: underline;
+}
+
+/* Bouton menu pour mobile */
+.menu-toggle {
+	display: none;
+	font-size: 24px;
+	cursor: pointer;
+}
+
+/* Section À propos */
+.apropos {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 40px;
+	gap: 40px;
+}
+
+.apropos .texte {
+	flex: 1;
+}
+
+.apropos .texte h2 {
+	font-size: 2em;
+	margin-bottom: 15px;
+}
+
+.apropos .texte p {
+	line-height: 1.6;
+	margin-bottom: 20px;
+}
+
+.apropos .btn {
+	display: inline-block;
+	background: #000;
+	color: #fff;
+	padding: 10px 20px;
+	border-radius: 5px;
+	text-decoration: none;
+	transition: background 0.3s;
+}
+
+.apropos .btn:hover {
+	background: #444;
+}
+
+.apropos .photo {
+	flex: 1;
+	text-align: center;
+}
+
+.apropos .photo img {
+	max-width: 80%;
+	border-radius: 10px;
+}
+
+/* Footer */
+.footer {
+	background-color: #f2f2f2;
+	padding: 15px 30px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-size: 14px;
+	position: fixed;
+	width: 100%;
+	bottom: 0;
+	left: 0;
+	box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.footer .prenom {
+	color: #000;
+	font-weight: bold;
+}
+
+/* ✅ RESPONSIVE DESIGN */
+@media (max-width: 992px) {
+	.apropos {
+		flex-direction: column;
+		text-align: center;
+	}
+	.apropos .photo img {
+		max-width: 60%;
+	}
+}
+
+@media (max-width: 768px) {
+	header nav ul {
+		display: none;
+		flex-direction: column;
+		background: #000;
+		position: absolute;
+		top: 60px;
+		right: 0;
+		width: 200px;
+		padding: 20px;
+	}
+
+	header nav ul.show {
+		display: flex;
+	}
+
+	.menu-toggle {
+		display: block;
+	}
+}
+
+@media (max-width: 480px) {
+	header .logo {
+		font-size: 1em;
+	}
+	.apropos .texte h2 {
+		font-size: 1.5em;
+	}
+	.footer {
+		flex-direction: column;
+		text-align: center;
+	}
+}

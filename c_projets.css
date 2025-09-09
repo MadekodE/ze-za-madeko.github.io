@@ -1,0 +1,155 @@
+/* Reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	background-color: white;
+}
+
+/* Header */
+header {
+	background-color: #000;
+	color: #fff;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px 40px;
+	position: relative;
+}
+
+header .logo {
+	font-size: 1.2em;
+	font-weight: bold;
+}
+
+header nav ul {
+	list-style: none;
+	display: flex;
+	gap: 20px;
+}
+
+header nav ul li a {
+	color: white;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+header nav ul li a:hover {
+	text-decoration: underline;
+}
+
+/* Menu hamburger */
+.menu-toggle {
+	display: none;
+	font-size: 26px;
+	cursor: pointer;
+	color: white;
+}
+
+/* Section projet */
+.projet {
+	background-color: #fff;
+	padding: 30px;
+	border-radius: 10px;
+	box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+	max-width: 800px;
+	margin: 40px auto;
+	text-align: center;
+}
+
+.projet h2 {
+	margin-bottom: 20px;
+	color: #3498db;
+}
+
+.projet p {
+	margin-bottom: 25px;
+	font-size: 18px;
+}
+
+.btn {
+	display: inline-block;
+	padding: 12px 25px;
+	background-color: #3498db;
+	color: #fff;
+	text-decoration: none;
+	border-radius: 5px;
+	transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+	background-color: #2980b9;
+}
+
+/* Footer */
+.footer {
+	background-color: #f2f2f2;
+	padding: 15px 30px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-size: 14px;
+	position: fixed;
+	width: 100%;
+	bottom: 0;
+	left: 0;
+	box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.footer .prenom {
+	color: #000;
+	font-weight: bold;
+}
+
+.footer .droits {
+	font-style: italic;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 992px) {
+	.projet {
+		padding: 20px;
+	}
+}
+
+@media (max-width: 768px) {
+	header nav ul {
+		display: none;
+		flex-direction: column;
+		background: #000;
+		position: absolute;
+		top: 60px;
+		right: 0;
+		width: 200px;
+		padding: 20px;
+	}
+
+	header nav ul.show {
+		display: flex;
+	}
+
+	.menu-toggle {
+		display: block;
+	}
+
+	.footer {
+		flex-direction: column;
+		text-align: center;
+	}
+}
+
+@media (max-width: 480px) {
+	header .logo {
+		font-size: 1em;
+	}
+	.projet h2 {
+		font-size: 1.5em;
+	}
+	.projet p {
+		font-size: 16px;
+	}
+}
